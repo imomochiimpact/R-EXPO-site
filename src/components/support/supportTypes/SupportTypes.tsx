@@ -10,7 +10,7 @@ type Plan = {
 
 const TARGETS: { label: string; note?: string }[] = [
   { label: "法人向け" },
-  { label: "個人向け", note: "（保護者の方）" },
+  { label: "個人向け", note: "（保護者の方のみ）" },
 ];
 
 const TYPES: { name: string; tone: AccentTone; plans: Plan[] }[] = [

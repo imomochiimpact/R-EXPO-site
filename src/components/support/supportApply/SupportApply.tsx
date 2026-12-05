@@ -14,7 +14,7 @@ export default function SupportApply() {
           <li className={styles.step}>
             <span className={styles.num}>01</span>
             <div>
-              <h3 className={styles.stepTitle}>個人向け協賛（保護者の方）</h3>
+              <h3 className={styles.stepTitle}>個人向け協賛（保護者の方のみ）</h3>
               <p className={styles.text}>ツムギノアンケートへの入力をお願いします。</p>
               <ul className={styles.subList}>
                 <li>1月31日をもって申込を締め切らせていただきます。</li>

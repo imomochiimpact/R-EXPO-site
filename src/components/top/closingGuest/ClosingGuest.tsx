@@ -45,7 +45,7 @@ export default function ClosingGuest() {
           <p className={styles.notice}>
             ゲストステージの観覧は、本校生徒および関係者（式典観覧券をお持ちの方）のみとなります。予めご了承ください。
             <TransitionLink href="/support" origin="underline" className={styles.noticeLink}>
-              式典観覧券について（個人向け協賛・保護者の方） →
+              式典観覧券について（保護者の方） →
             </TransitionLink>
           </p>
         </div>
