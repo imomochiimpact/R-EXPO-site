@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 
 const FALLBACK_MS = 1500;
-const STAGGER_MS = 70;
+const STAGGER_MS = 40;
 
 export default function ScrollReveal() {
   useEffect(() => {
@@ -27,7 +27,7 @@ export default function ScrollReveal() {
       pending = pending.filter((el) => {
         if (!el.isConnected) return false;
         if (el.getBoundingClientRect().top < limit) {
-          show(el, (batch++ % 6) * STAGGER_MS);
+          show(el, (batch++ % 4) * STAGGER_MS);
           return false;
         }
         return true;

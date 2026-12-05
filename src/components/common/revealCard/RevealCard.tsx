@@ -37,8 +37,8 @@ export default function RevealCard({ href, num, title, sub, tone }: Props) {
         setPosition(e);
         e.currentTarget.dataset.on = "true";
       }}
-      onPointerMove={setPosition}
       onPointerLeave={(e) => {
+        setPosition(e);
         e.currentTarget.dataset.on = "false";
       }}
     >

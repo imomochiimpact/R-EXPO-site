@@ -93,15 +93,15 @@ a:has(img) {
 
 [data-reveal="hidden"] {
   opacity: 0;
-  transform: translateY(22px);
+  transform: translateY(12px);
 }
 
 [data-reveal="shown"] {
   opacity: 1;
   transform: none;
   transition:
-    opacity 0.7s ease,
-    transform 0.8s var(--ease-out);
+    opacity 0.4s ease,
+    transform 0.5s var(--ease-out);
 }
 
 @keyframes barRun {

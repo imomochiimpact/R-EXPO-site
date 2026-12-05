@@ -13,12 +13,12 @@ type Props = {
   className?: string;
 };
 
-const setFill = (e: PointerEvent<HTMLElement>, r: string | null) => {
+const setFill = (e: PointerEvent<HTMLElement>, r: string) => {
   const el = e.currentTarget;
   const rect = el.getBoundingClientRect();
   el.style.setProperty("--x", `${e.clientX - rect.left}px`);
   el.style.setProperty("--y", `${e.clientY - rect.top}px`);
-  if (r !== null) el.style.setProperty("--r", r);
+  el.style.setProperty("--r", r);
 };
 
 export default function FillButton({
@@ -45,7 +45,6 @@ export default function FillButton({
   );
   const handlers = {
     onPointerEnter: (e: PointerEvent<HTMLElement>) => setFill(e, "160%"),
-    onPointerMove: (e: PointerEvent<HTMLElement>) => setFill(e, null),
     onPointerLeave: (e: PointerEvent<HTMLElement>) => setFill(e, "0px"),
   };
 
