@@ -1,5 +1,5 @@
 import Image from "next/image";
-import TransitionLink from "@/components/common/pageTransration/TransrationLink";
+import TransitionLink from "@/components/common/pageTransition/TransitionLink";
 import type { CSSProperties } from "react";
 import type { HistoryPhoto } from "@/types/history";
 import styles from "./ArchivePreview.module.css";
@@ -11,7 +11,7 @@ type Props = {
 };
 
 const MIN_PER_LOOP = 8;
-const SECONDS_PER_PHOTO = 6;
+const SECONDS_PER_PHOTO = 9;
 
 export default function ArchiveMarquee({ photos, href, title }: Props) {
   const repeat = Math.max(1, Math.ceil(MIN_PER_LOOP / photos.length));
@@ -36,7 +36,6 @@ export default function ArchiveMarquee({ photos, href, title }: Props) {
                       unoptimized
                       className={styles.photoImage}
                     />
-                    {photo.label && <span className={styles.caption}>{photo.label}</span>}
                   </TransitionLink>
                 </li>
               );

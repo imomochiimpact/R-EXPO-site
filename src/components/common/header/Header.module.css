@@ -19,9 +19,16 @@
     visibility 0.4s;
 }
 
-:global(html[data-hero-visible="true"]) .logo {
+:global(html[data-hero-visible="true"]) .header[data-kv="false"] .logo {
   opacity: 0;
   visibility: hidden;
+}
+
+@media (min-width: 980px) {
+  :global(html[data-hero-visible="true"]) .logo {
+    opacity: 0;
+    visibility: hidden;
+  }
 }
 
 /* 全面を覆う遷移では幕の裏で一瞬で切り替える。ヘッダー起点（data-transition-edge）はロゴが覆われないのでフェードのまま */

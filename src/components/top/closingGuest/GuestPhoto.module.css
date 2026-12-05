@@ -1,0 +1,50 @@
+.photoWrap {
+  position: relative;
+  width: min(100%, 480px);
+  margin: 0 auto;
+  rotate: -1.2deg;
+}
+
+.shadow {
+  position: absolute;
+  inset: 0;
+  background-color: var(--primary);
+  translate: 12px 12px;
+}
+
+.frame {
+  position: relative;
+  aspect-ratio: 1;
+  border: 8px solid var(--white);
+  background-color: var(--navy20);
+  overflow: hidden;
+}
+
+.photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.sparkle {
+  position: absolute;
+  top: -24px;
+  left: -14px;
+  z-index: 3;
+  width: clamp(44px, 6vw, 76px);
+}
+
+.burst {
+  position: absolute;
+  top: -34px;
+  right: clamp(10px, 3vw, 40px);
+  z-index: 3;
+  width: clamp(30px, 3.4vw, 42px);
+}
+
+@media (min-width: 980px) {
+  .photoWrap {
+    width: min(480px, 42vw, calc(100svh - var(--header-h) - 120px));
+  }
+}

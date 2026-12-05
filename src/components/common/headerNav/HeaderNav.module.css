@@ -14,7 +14,7 @@
   height: calc(var(--header-logo) * 1.24);
   padding: calc(var(--header-logo) * 0.16) 0 0; /* 文字を下線側へ寄せる */
   color: var(--navy20);
-  font-size: clamp(13px, 0.3vw + 10px, 15px);
+  font-size: var(--text-md);
   text-decoration: none;
   transition:
     color 0.3s,

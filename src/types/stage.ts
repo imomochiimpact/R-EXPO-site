@@ -12,4 +12,5 @@ export type Stage = {
   catch: string;
   description: string;
   programs: string[];
+  photo: { src: string; label: string; past?: boolean };
 };

@@ -1,6 +1,8 @@
 .footer {
   border-top: 1px solid var(--border);
   background-color: var(--surfaceVariant);
+  background-image: var(--grid-lines-dark);
+  background-size: 28px 28px;
 }
 
 .inner {
@@ -22,7 +24,7 @@
 .org {
   margin: 14px 0 0;
   color: var(--textSub);
-  font-size: 12px;
+  font-size: var(--text-xs);
 }
 
 .buttons {
@@ -33,6 +35,6 @@
 
 .credit {
   color: var(--textSub);
-  font-size: 12px;
+  font-size: var(--text-xs);
   line-height: 1.8;
 }

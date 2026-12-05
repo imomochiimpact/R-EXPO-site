@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     "/",
     ...NAV_ITEMS.filter((item) => item.published && item.href !== "/history").map((item) => item.href),
+    "/news",
     ...(PAGE_OPEN.history ? HISTORY.map((entry) => `/history/${entry.year}`) : []),
   ];
 

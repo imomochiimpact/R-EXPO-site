@@ -1,5 +1,6 @@
 export type NewsItem = {
+  id: number;
   date: string;
   title: string;
-  href?: string;
+  content?: string;
 };

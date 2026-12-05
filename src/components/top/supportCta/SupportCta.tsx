@@ -6,7 +6,6 @@ export default function SupportCta() {
     <section className={styles.cta} aria-labelledby="support-heading">
       <div className={styles.inner}>
         <div data-reveal="">
-          <p className={styles.label}>SUPPORT</p>
           <h2 id="support-heading" className={styles.title} data-word="SUPPORT">
             寄付・協賛のお願い
           </h2>

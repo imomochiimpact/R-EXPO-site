@@ -1,4 +1,4 @@
-import TransitionLink from "@/components/common/pageTransration/TransrationLink";
+import TransitionLink from "@/components/common/pageTransition/TransitionLink";
 import { LATEST_HISTORY } from "@/constants/history";
 import ArchiveMarquee from "./ArchiveMarquee";
 import styles from "./ArchivePreview.module.css";
@@ -11,11 +11,14 @@ export default function ArchivePreview() {
     <section className={styles.archive} aria-labelledby="archive-heading">
       <div className={styles.inner}>
         <div className={styles.head} data-reveal="">
-          <h2 id="archive-heading" className={styles.label}>
-            ARCHIVE {year}
-          </h2>
-          <TransitionLink href={`/history`} origin="underline" className={styles.more}>
-            過去開催の記録を見る →
+          <div>
+            <p className={styles.label}>ARCHIVE {year}</p>
+            <h2 id="archive-heading" className={styles.heading}>
+              昨年度の様子
+            </h2>
+          </div>
+          <TransitionLink href="/history" origin="underline" className={styles.more}>
+            過去の開催を詳しく見る →
           </TransitionLink>
         </div>
       </div>

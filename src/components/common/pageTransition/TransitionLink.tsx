@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import type { ComponentProps, MouseEvent } from "react";
 import { toneForHref } from "@/constants/navigation";
 import type { TransitionTone } from "@/types/tone";
-import { usePageTransition } from "@/components/common/pageTransration/PageTransrationProvider";
+import { usePageTransition } from "@/components/common/pageTransition/PageTransitionProvider";
 
 type Origin = "self" | "border-left" | "underline";
 

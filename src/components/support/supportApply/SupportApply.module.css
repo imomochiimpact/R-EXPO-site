@@ -29,9 +29,16 @@
   font-weight: 700;
 }
 
+.stepTitle {
+  margin: 0 0 6px;
+  color: var(--primary);
+  font-size: var(--text-md);
+  font-weight: 700;
+}
+
 .text {
   margin: 0;
-  font-size: 15px;
+  font-size: var(--text-md);
   line-height: 1.9;
 }
 
@@ -39,7 +46,7 @@
   margin: 8px 0 0;
   padding-left: 1.2em;
   color: var(--textSub);
-  font-size: 13.5px;
+  font-size: var(--text-sm);
   line-height: 1.9;
 }
 
@@ -50,7 +57,7 @@
 .note {
   margin: 20px 0 0;
   color: var(--textPrimary);
-  font-size: 15px;
+  font-size: var(--text-md);
   line-height: 2;
   text-wrap: pretty;
 }
@@ -69,9 +76,9 @@
   min-width: 0;
   color: var(--primary);
   font-family: var(--font-en);
-  font-size: 15px;
+  font-size: clamp(13px, 3.6vw, var(--text-md));
   text-decoration: none;
-  overflow-wrap: anywhere;
+  white-space: nowrap;
 }
 
 .url:hover {
@@ -87,13 +94,13 @@
 .sponsorsTitle {
   margin: 0;
   color: var(--primary);
-  font-size: 13px;
+  font-size: var(--text-sm);
   font-weight: 700;
 }
 
 .sponsorsText {
   margin: 6px 0 0;
   color: var(--textSub);
-  font-size: 13px;
+  font-size: var(--text-sm);
   line-height: 1.8;
 }

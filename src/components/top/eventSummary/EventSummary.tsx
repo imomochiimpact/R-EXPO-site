@@ -1,20 +1,17 @@
 import FillButton from "@/components/common/fillButton/FillButton";
 import { EVENT } from "@/constants/event";
+import { SHOW_KEY_VISUAL } from "@/constants/keyVisual";
+import { weekdayOf } from "@/lib/weekday";
 import styles from "./EventSummary.module.css";
-
-const WEEKDAYS = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"];
-
-const weekdayOf = (date: string) => {
-  const [y, m, d] = date.split(".").map(Number);
-  if (!y || !m || !d) return "";
-  return WEEKDAYS[new Date(y, m - 1, d).getDay()];
-};
 
 export default function EventSummary() {
   const weekday = weekdayOf(EVENT.date);
 
   return (
-    <section className={styles.summary} aria-label="開催概要">
+    <section
+      className={styles.summary}
+      data-kv={SHOW_KEY_VISUAL}
+      aria-label="開催概要">
       <div className={styles.inner}>
         <div data-reveal="">
           <p className={styles.label}>DATE</p>

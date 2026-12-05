@@ -9,30 +9,41 @@ export default function SupportApply() {
   return (
     <div className={styles.grid}>
       <section aria-labelledby="support-apply-heading" data-reveal="">
-        <SectionTitle id="support-apply-heading" label="HOW TO APPLY" title="申込方法" />
+        <SectionTitle id="support-apply-heading" title="申込方法" />
         <ol className={styles.steps}>
           <li className={styles.step}>
             <span className={styles.num}>01</span>
-            <p className={styles.text}>下記の申込フォームに必要事項をご入力ください。</p>
+            <div>
+              <h3 className={styles.stepTitle}>個人向け協賛（保護者の方）</h3>
+              <p className={styles.text}>ツムギノアンケートへの入力をお願いします。</p>
+              <ul className={styles.subList}>
+                <li>1月31日をもって申込を締め切らせていただきます。</li>
+                <li>2月初旬に式典観覧券を生徒にお渡しいたします。</li>
+                <li>2月25日に協賛額を学費口座から引き落とさせていただきます（領収証の発行はありません）。</li>
+              </ul>
+            </div>
           </li>
           <li className={styles.step}>
             <span className={styles.num}>02</span>
             <div>
-              <p className={styles.text}>ご入力いただいたメールアドレスへ、本校よりご連絡いたします。</p>
+              <h3 className={styles.stepTitle}>その他のご支援</h3>
+              <p className={styles.text}>
+                下記の申込フォームに必要事項をご入力ください。その後、必要に応じて、ご入力いただいたメールアドレスへ本校よりご連絡を差し上げます。
+              </p>
               <ul className={styles.subList}>
-                <li>寄付・協賛の方：入金方法や特典のご案内</li>
-                <li>協力の方：ポスター・チラシのお渡しについてのご相談</li>
+                <li>寄付・協賛いただける方：特典のご案内など</li>
+                <li>協力いただける方：ポスターやチラシをお渡しするご相談など</li>
               </ul>
+              <FillButton href={EXTERNAL_LINKS.supportForm} variant="solid" external className={styles.action}>
+                申込フォームを開く
+              </FillButton>
             </div>
           </li>
         </ol>
-        <FillButton href={EXTERNAL_LINKS.supportForm} variant="solid" external className={styles.action}>
-          申込フォームを開く
-        </FillButton>
       </section>
 
       <section aria-labelledby="support-other-heading" data-reveal="">
-        <SectionTitle id="support-other-heading" label="REQUEST" title="その他のお願い" />
+        <SectionTitle id="support-other-heading" title="その他のお願い" />
         <p className={styles.note}>
           メール・アプリ・ホームページなどで、本サイトの URL をご案内いただけますと幸いです。
         </p>

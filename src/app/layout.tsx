@@ -7,7 +7,7 @@ import { SITE_DESCRIPTION, SITE_URL } from "@/constants/site";
 import "./globals.css";
 import Loeder from "@/components/common/loader/Loader";
 import LoadedCheckScript from "@/components/common/loader/LoadedCheckScript";
-import PageTransitionProvider from "@/components/common/pageTransration/PageTransrationProvider";
+import PageTransitionProvider from "@/components/common/pageTransition/PageTransitionProvider";
 
 // 日本語
 const zenKaku = Zen_Kaku_Gothic_New({

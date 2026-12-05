@@ -8,7 +8,7 @@ import styles from "./LocationTransit.module.css";
 export default function LocationTransit() {
   return (
     <section className={styles.section} aria-labelledby="transit-heading">
-      <SectionTitle id="transit-heading" label="BY TRAIN" title="公共交通機関でお越しの方" tone="green" size="sm" />
+      <SectionTitle id="transit-heading" title="公共交通機関でお越しの方" tone="green" size="sm" />
       <p className={styles.nearest}>{EVENT.access.train}</p>
       <div className={styles.walk}>
         <h3 className={styles.walkHeading}>東札幌駅から会場まで（徒歩約10分）</h3>

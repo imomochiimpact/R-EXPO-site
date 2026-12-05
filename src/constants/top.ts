@@ -7,10 +7,10 @@ export const TOP_LINKS: {
   sub: string;
   tone: AccentTone;
 }[] = [
-  { href: "/about", title: "コンセプト・ご挨拶", sub: "校長・生徒会長・委員長より", tone: "pink" },
-  { href: "/location", title: "会場情報", sub: "日時・会場・アクセス・地図", tone: "green" },
-  { href: "/support", title: "寄付・協賛のお願い", sub: "ご支援をお考えの皆さまへ", tone: "blue" },
-  { href: `/history/${LATEST_HISTORY.year}`, title: "過去開催の記録", sub: "前回の様子と規模", tone: "purple" },
+  { href: "/about", title: "イベントを知る", sub: "コンセプトや企画をご紹介します", tone: "pink" },
+  { href: "/location", title: "会場へ行く", sub: "会場までのアクセスをご案内します", tone: "green" },
+  { href: "/support", title: "支援する", sub: "寄付・協賛の方法をご案内します", tone: "blue" },
+  { href: `/history/${LATEST_HISTORY.year}`, title: "過去の様子", sub: "昨年度の開催を振り返ります", tone: "purple" },
 ];
 
 export const HERO_IMAGE = {

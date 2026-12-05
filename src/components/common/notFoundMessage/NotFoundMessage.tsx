@@ -1,4 +1,4 @@
-import TransitionLink from "@/components/common/pageTransration/TransrationLink";
+import TransitionLink from "@/components/common/pageTransition/TransitionLink";
 import styles from "./NotFoundMessage.module.css";
 
 export default function NotFoundMessage() {

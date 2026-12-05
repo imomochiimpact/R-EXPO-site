@@ -1,6 +1,6 @@
 "use client";
 
-import TransitionLink from "@/components/common/pageTransration/TransrationLink";
+import TransitionLink from "@/components/common/pageTransition/TransitionLink";
 import type { PointerEvent, ReactNode } from "react";
 import styles from "./FillButton.module.css";
 

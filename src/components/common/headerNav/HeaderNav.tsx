@@ -1,6 +1,6 @@
 "use client";
 
-import TransitionLink from "@/components/common/pageTransration/TransrationLink";
+import TransitionLink from "@/components/common/pageTransition/TransitionLink";
 import { usePathname } from "next/navigation";
 import { NAV_ITEMS } from "@/constants/navigation";
 import styles from "./HeaderNav.module.css";

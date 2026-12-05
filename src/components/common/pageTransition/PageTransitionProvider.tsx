@@ -4,7 +4,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { createContext, useCallback, useContext, useEffect, useRef } from "react";
 import type { ReactNode } from "react";
 import type { TransitionTone } from "@/types/tone";
-import styles from "./PageTransration.module.css";
+import styles from "./PageTransition.module.css";
 
 type Start = (href: string, origin: DOMRect, tone: TransitionTone, edgeY?: number) => void;
 

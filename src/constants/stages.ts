@@ -8,6 +8,7 @@ export const STAGES: Stage[] = [
     shape: "circle",
     catch: "国境を越えた学びが育む未来。",
     description: "海外研修や留学・国際交流活動に参加した中高生や、世界を舞台に活動する中高生が、各々の経験や学びについて発表します。多様な価値観に触れ広がった視野と、中高生の学校の枠を大きく超えた体験・学びをぜひご覧ください。",
+    photo: { src: "https://img.r-expo.site/2026/photos/Galapagos.webp", label: "ガラパゴス諸島のウミイグアナ" },
     programs: [
       "国際部プレゼン発表",
       "トビタテ！留学JAPAN 特別企画",
@@ -23,6 +24,7 @@ export const STAGES: Stage[] = [
     shape: "square",
     catch: "その問いが、世界を動かす。",
     description: "自分の「なぜ？」から始まった探究から、国内外の社会課題に挑む研究まで。中高生が試行錯誤を重ねてきた成果を、ポスターセッションやプレゼンテーション、ブース形式で発表します。学校の枠を越えた知の交流をお楽しみください。",
+    photo: { src: "https://img.r-expo.site/2026/photos/poster.webp", label: "課題研究ポスターセッション", past: true },
     programs: [
       "SSH国際共同研究発表会",
       "RED Talks",
@@ -38,6 +40,7 @@ export const STAGES: Stage[] = [
     shape: "triangle",
     catch: "感性が共鳴する、創造の舞台。",
     description: "バンド、ダンス、演劇など、中高生の情熱と創造力が爆発するステージです。舞台上のパフォーマンスだけでなく、美術作品の展示やE-Sports大会など、五感で楽しめる多彩なプログラムが会場全体を彩ります。",
+    photo: { src: "https://img.r-expo.site/2026/photos/band.webp", label: "バンド・ダンス発表", past: true },
     programs: [
       "ぷよテトE-Sports大会",
       "芸術発表",
@@ -53,6 +56,7 @@ export const STAGES: Stage[] = [
     shape: "semicircle",
     catch: "社会と繋がる共創の架け橋。",
     description: "協賛企業によるブース出展や講演会、大学との連携企画など、中高生と社会がつながるエリアです。将来のキャリアや進路を考えるきっかけとなる出会いはもちろん、生徒とのコラボレーション発表もお楽しみください。",
+    photo: { src: "https://img.r-expo.site/2026/photos/booth1.webp", label: "協賛企業によるブース出展", past: true },
     programs: [
       "アルキタ杯コラボレーション ダンス発表",
       "ぷよぷよプログラミング",

@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import TransitionLink from "@/components/common/pageTransration/TransrationLink";
+import TransitionLink from "@/components/common/pageTransition/TransitionLink";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { EXTERNAL_LINKS } from "@/constants/links";

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import ComingSoon from "@/components/common/comingSoon/ComingSoon";
 import PageHeader from "@/components/common/pageHeader/PageHeader";
 import { PAGE_OPEN } from "@/constants/pages";
+import Programs from "@/components/about/programs/Programs";
 import Concept from "@/components/about/concept/Concept";
 import StageOverview from "@/components/stage/stageOverview/StageOverview";
 import Greetings from "@/components/about/greetings/Greetings";
@@ -23,6 +24,7 @@ export default function Page() {
     <main>
       <PageHeader label="ABOUT" title="R-EXPO 2027について" tone="pink" />
       <Concept />
+      <Programs />
       <StageOverview />
       <Greetings />
     </main>

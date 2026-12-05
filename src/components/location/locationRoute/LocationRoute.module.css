@@ -36,7 +36,8 @@
 .flow {
   --arrow-gap: 18px;
   display: grid;
-  width: 1000px;
+  width: 100%;
+  min-width: 1000px;
   grid-template-columns: max-content 1fr max-content max-content max-content;
   gap: var(--arrow-gap);
   align-items: stretch;
@@ -58,6 +59,10 @@
   margin: 0;
   padding: 0;
   list-style: none;
+}
+
+.route > .node {
+  flex: 1 1 auto;
 }
 
 .node {

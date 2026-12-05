@@ -1,5 +1,7 @@
 .section {
   background-color: var(--surfaceVariant);
+  background-image: var(--grid-lines-dark);
+  background-size: 28px 28px;
 }
 
 .list {

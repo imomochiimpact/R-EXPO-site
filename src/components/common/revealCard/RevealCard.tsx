@@ -1,6 +1,6 @@
 "use client";
 
-import TransitionLink from "@/components/common/pageTransration/TransrationLink";
+import TransitionLink from "@/components/common/pageTransition/TransitionLink";
 import { useRef } from "react";
 import type { PointerEvent } from "react";
 import type { AccentTone } from "@/types/tone";
@@ -8,7 +8,7 @@ import styles from "./RevealCard.module.css";
 
 type Props = {
   href: string;
-  num: string;
+  num?: string;
   title: string;
   sub: string;
   tone: AccentTone;
@@ -43,7 +43,7 @@ export default function RevealCard({ href, num, title, sub, tone }: Props) {
       }}
     >
       <span className={styles.reveal} aria-hidden="true" />
-      <span className={styles.num}>{num}</span>
+      {num && <span className={styles.num}>{num}</span>}
       <span className={styles.bottom}>
         <span>
           <span className={styles.title}>{title}</span>

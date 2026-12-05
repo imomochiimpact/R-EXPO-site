@@ -1,0 +1,141 @@
+.inner {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: clamp(36px, 6vw, 72px) var(--gutter) clamp(56px, 8vw, 112px);
+}
+
+.article {
+  padding: clamp(24px, 3vw, 40px);
+  border: 1px solid var(--border);
+  background-color: var(--white);
+  animation: rise 0.6s var(--ease-out) both;
+}
+
+.article::before {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 4px;
+  margin-bottom: 16px;
+  background-color: var(--accentBlue);
+  transform-origin: left;
+  animation: draw 0.7s var(--ease-out) 0.25s both;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes draw {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.date {
+  color: var(--textSub);
+  font-family: var(--font-num);
+  font-size: var(--text-md);
+  font-weight: 500;
+}
+
+.title {
+  margin: 8px 0 0;
+  color: var(--primary);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.content {
+  margin: 20px 0 0;
+  font-size: var(--text-md);
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+
+.content > :first-child {
+  margin-top: 0;
+}
+
+.content p,
+.content li {
+  white-space: pre-line;
+}
+
+.content p,
+.content ul,
+.content ol,
+.content blockquote {
+  margin: 1em 0 0;
+}
+
+.content h1,
+.content h2,
+.content h3,
+.content h4 {
+  margin: 1.6em 0 0;
+  color: var(--primary);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.content ul,
+.content ol {
+  padding-left: 1.4em;
+}
+
+.content a {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.content blockquote {
+  padding-left: 16px;
+  border-left: 4px solid var(--border);
+  color: var(--textSecondary);
+}
+
+.content img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1em 0 0;
+}
+
+.content hr {
+  margin: 2em 0 0;
+  border: 0;
+  border-top: 1px solid var(--border);
+}
+
+.empty {
+  margin: 0;
+  font-size: var(--text-md);
+}
+
+.back {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 32px;
+  margin-top: 28px;
+}
+
+.backLink {
+  border-bottom: 1px solid var(--primary);
+  color: var(--primary);
+  font-size: var(--text-sm);
+  text-decoration: none;
+}

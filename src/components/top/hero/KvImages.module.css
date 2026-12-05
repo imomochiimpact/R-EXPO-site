@@ -1,0 +1,91 @@
+.kv {
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 100%;
+  aspect-ratio: 11583 / 16384;
+}
+
+.layer {
+  position: absolute;
+  animation: kvIn 0.5s var(--ease-out) both;
+  animation-delay: calc(var(--enter, 0s) * 0.5);
+}
+
+.layer img,
+.starTrail {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.starFade {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 175%;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 42.857%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 42.857%);
+}
+
+.layer .starTrail {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 57.143%;
+  height: 100%;
+}
+
+.still {
+  display: block;
+}
+
+.blink {
+  animation: kvBlink var(--blink-d, 10s) ease-in-out infinite;
+  animation-delay: var(--blink-delay, 0s);
+}
+
+.decors {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.decor {
+  position: absolute;
+  height: auto;
+}
+
+@keyframes kvIn {
+  from {
+    opacity: 0;
+    translate: 0 40px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+@keyframes kvBlink {
+  0%,
+  30%,
+  70%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.3;
+  }
+}
+
+@media (max-width: 979px) {
+  .kv {
+    position: relative;
+    right: auto;
+    width: 100%;
+    height: auto;
+  }
+}

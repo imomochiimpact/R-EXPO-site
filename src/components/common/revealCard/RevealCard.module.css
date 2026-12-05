@@ -4,9 +4,9 @@
   position: relative;
   display: grid;
   flex: 1;
-  gap: 10px;
-  align-content: space-between;
-  min-height: 160px;
+  gap: 24px;
+  align-content: start;
+  min-height: 112px;
   padding: 22px 24px;
   overflow: hidden;
   border-left: 7px solid var(--accent);
@@ -41,7 +41,7 @@
 
 .num {
   font-family: var(--font-num);
-  font-size: 13px;
+  font-size: var(--text-sm);
   font-weight: 500;
   letter-spacing: 0.14em;
 }
@@ -55,19 +55,21 @@
 
 .title {
   display: block;
-  font-size: 19px;
+  font-size: var(--text-lg);
   font-weight: 700;
 }
 
 .sub {
   display: block;
   margin-top: 6px;
-  font-size: 13px;
+  font-size: var(--text-sm);
+  word-break: auto-phrase;
+  text-wrap: pretty;
 }
 
 .arrow {
   font-family: var(--font-num);
-  font-size: 18px;
+  font-size: var(--text-lg);
   font-weight: 500;
 }
 

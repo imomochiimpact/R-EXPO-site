@@ -34,7 +34,7 @@ export default async function Greetings() {
   return (
     <section className={styles.section} aria-labelledby="greeting-heading">
       <div className={styles.inner}>
-        <SectionTitle id="greeting-heading" label="GREETING" title="開催にあたって" tone="pink" />
+        <SectionTitle id="greeting-heading" title="開催にあたって" tone="pink" />
         <div className={styles.list}>
           {greetings.map((g) => (
             <article key={g.id} className={styles.card} data-reveal="">

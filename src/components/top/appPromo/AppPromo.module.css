@@ -1,0 +1,77 @@
+.section {
+  background-color: var(--surfaceVariant);
+  background-image: var(--grid-lines-dark);
+  background-size: 28px 28px;
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: clamp(24px, 4vw, 56px);
+  align-items: center;
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: clamp(40px, 6vw, 80px) var(--gutter);
+}
+
+.lead {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.lead p {
+  margin: 0;
+  font-size: var(--text-md);
+  line-height: 1.8;
+}
+
+.icon {
+  flex: 0 0 auto;
+  width: 72px;
+  height: 72px;
+}
+
+.features {
+  margin: 20px 0 0;
+  padding-left: 1.2em;
+  color: var(--primary);
+  font-size: var(--text-md);
+  font-weight: 700;
+  line-height: 2;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.shots {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(8px, 1.5vw, 16px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.shot {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 979px) {
+  .inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 599px) {
+  .shots {
+    display: none;
+  }
+}

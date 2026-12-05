@@ -1,4 +1,4 @@
-import TransitionLink from "@/components/common/pageTransration/TransrationLink";
+import TransitionLink from "@/components/common/pageTransition/TransitionLink";
 import { HISTORY } from "@/constants/history";
 import styles from "./HistoryTabs.module.css";
 

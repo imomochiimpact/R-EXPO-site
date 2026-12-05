@@ -8,7 +8,7 @@ import { PAGE_OPEN } from "@/constants/pages";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
-  title: "アクセス",
+  title: "会場・アクセス",
 };
 
 export default function Page() {

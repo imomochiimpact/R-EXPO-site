@@ -1,5 +1,7 @@
 .section {
-  background-color: var(--surfaceVariant);
+  background-color: var(--bgScreen);
+  background-image: var(--grid-lines-dark);
+  background-size: 28px 28px;
 }
 
 .inner {
@@ -17,8 +19,10 @@
 
 .card {
   padding: clamp(24px, 3vw, 36px);
+  border: 1px solid var(--border);
   border-top: 4px solid var(--accentPink);
   background-color: var(--white);
+  color: var(--textPrimary);
 }
 
 .heading {
@@ -29,7 +33,7 @@
 
 .role {
   color: var(--textSub);
-  font-size: 13px;
+  font-size: var(--text-sm);
   font-weight: 500;
   line-height: 1.6;
 }
@@ -44,7 +48,7 @@
 .body {
   margin: 16px 0 0;
   color: var(--textPrimary);
-  font-size: 15px;
+  font-size: var(--text-md);
   line-height: 2.05;
   text-wrap: pretty;
   white-space: pre-line;

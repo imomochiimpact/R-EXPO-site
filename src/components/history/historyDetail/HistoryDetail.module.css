@@ -21,7 +21,7 @@
 }
 
 .title {
-  font-size: clamp(18px, 2.2vw, 22px);
+  font-size: clamp(19px, 2.2vw, 22px);
   font-weight: 700;
 }
 
@@ -36,7 +36,7 @@
 .summary {
   max-width: 40em;
   color: var(--textSub);
-  font-size: 14.5px;
+  font-size: var(--text-sm);
   line-height: 2;
 }
 
@@ -100,27 +100,27 @@
   padding: 40px 16px 14px;
   background: linear-gradient(to top, rgb(0 22 74 / 0.8), rgb(0 22 74 / 0));
   color: var(--white);
-  font-size: 14px;
+  font-size: var(--text-md);
   font-weight: 700;
   line-height: 1.5;
 }
 
 .photo[data-wide] .caption {
-  font-size: clamp(14px, 1.4vw, 17px);
+  font-size: var(--text-md);
 }
 
 .photosNote {
   margin: 16px 0 0;
   color: var(--primary);
   font-family: var(--font-num);
-  font-size: clamp(18px, 2.2vw, 24px);
+  font-size: clamp(19px, 2.2vw, 24px);
   font-weight: 700;
   text-align: right;
 }
 
 .photoEmpty {
   color: var(--textMuted);
-  font-size: 12px;
+  font-size: var(--text-xs);
 }
 
 .stats {
@@ -138,7 +138,7 @@
 
 .statLabel {
   color: var(--textSub);
-  font-size: 13px;
+  font-size: var(--text-sm);
   font-weight: 500;
 }
 

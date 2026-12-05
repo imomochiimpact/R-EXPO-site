@@ -1,4 +1,4 @@
-import TransitionLink from "@/components/common/pageTransration/TransrationLink";
+import TransitionLink from "@/components/common/pageTransition/TransitionLink";
 import PageHeader from "@/components/common/pageHeader/PageHeader";
 import type { AccentTone } from "@/types/tone";
 import styles from "./ComingSoon.module.css";
