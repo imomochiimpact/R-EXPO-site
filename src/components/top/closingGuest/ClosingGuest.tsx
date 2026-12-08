@@ -43,7 +43,7 @@ export default function ClosingGuest() {
             <p className={styles.lead}>{g.lead}</p>
           </div>
           <p className={styles.notice}>
-            ゲストステージの観覧は、本校生徒および関係者（式典観覧券をお持ちの方）のみとなります。予めご了承ください。
+            本ステージは立命館慶祥生徒・保護者（協賛申込者のみ）・招待者のみ観覧可能です。予めご了承ください。
             <TransitionLink href="/support" origin="underline" className={styles.noticeLink}>
               式典観覧券について（保護者の方） →
             </TransitionLink>
