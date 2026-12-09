@@ -19,13 +19,13 @@ export default function Home() {
     <main>
       <Hero />
       <EventSummary />
-      <ClosingGuest />
       <ProgramsTeaser />
+      <ClosingGuest />
       <AppPromo />
       {/* <ConceptIntro /> */}
       {/* <ArchivePreview /> */}
-      <SupportCta />
       <NewsList />
+      <SupportCta />
       <PageLinks />
     </main>
   );
