@@ -1,5 +1,6 @@
 import Image from "next/image";
 import FillButton from "@/components/common/fillButton/FillButton";
+import StoreIcon from "@/components/common/storeIcon/StoreIcon";
 import SectionTitle from "@/components/common/sectionTitle/SectionTitle";
 import { EXTERNAL_LINKS } from "@/constants/links";
 import styles from "./AppPromo.module.css";
@@ -34,10 +35,10 @@ export default function AppPromo() {
             ))}
           </ul>
           <div className={styles.buttons}>
-            <FillButton href={EXTERNAL_LINKS.appStore} variant="solid" external>
+            <FillButton href={EXTERNAL_LINKS.appStore} variant="solid" external icon={<StoreIcon store="apple" />}>
               App Store
             </FillButton>
-            <FillButton href={EXTERNAL_LINKS.googlePlay} variant="solid" external>
+            <FillButton href={EXTERNAL_LINKS.googlePlay} variant="solid" external icon={<StoreIcon store="googlePlay" />}>
               Google Play
             </FillButton>
           </div>

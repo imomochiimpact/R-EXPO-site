@@ -13,20 +13,49 @@
 .table {
   width: 100%;
   margin-top: 24px;
-  border-collapse: collapse;
+  border-collapse: separate;
+  border-spacing: 0;
   table-layout: fixed;
   text-align: center;
 }
 
 .table th,
 .table td {
-  border: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
   background-color: var(--white);
+}
+
+/* 角丸のため separate で組み、線は右・下を基本に、外周だけ上・左を足す */
+.table thead th {
+  border-top: 1px solid var(--border);
+}
+
+.table .corner + th {
+  border-left: 1px solid var(--border);
+  border-top-left-radius: var(--radius);
+}
+
+.table thead th:last-child {
+  border-top-right-radius: var(--radius);
+}
+
+.table tbody tr:first-child .name {
+  border-top: 1px solid var(--border);
+  border-top-left-radius: var(--radius);
+}
+
+.table tbody tr:last-child .name {
+  border-bottom-left-radius: var(--radius);
+}
+
+.table tbody tr:last-child td:last-child {
+  border-bottom-right-radius: var(--radius);
 }
 
 .table .corner {
   width: clamp(72px, 14vw, 180px);
-  border-style: hidden;
+  border: 0;
   background-color: transparent;
 }
 

@@ -99,6 +99,7 @@
 
 .station,
 .transfer {
+  border-radius: var(--radius);
   background-color: color-mix(in srgb, var(--blue20) 55%, var(--white));
 }
 
@@ -111,6 +112,7 @@
 }
 
 .ride {
+  border-radius: var(--radius);
   min-width: 60px;
   border: 1px solid var(--border);
   background-color: var(--white);
@@ -142,6 +144,7 @@
 }
 
 .goal {
+  border-radius: var(--radius);
   border: 2px solid var(--primary);
   background-color: var(--white);
 }

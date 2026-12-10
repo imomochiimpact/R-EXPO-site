@@ -1,3 +1,4 @@
+import StoreIcon from "@/components/common/storeIcon/StoreIcon";
 import FillButton from "@/components/common/fillButton/FillButton";
 import LoaderImage from "@/components/common/loaderImage/LoaderImage";
 import SectionTitle from "@/components/common/sectionTitle/SectionTitle";
@@ -15,10 +16,10 @@ export default function StageOverview() {
           R-EXPO 2027は、4つのステージで構成されます。各企画の詳細は公式アプリでご覧いただけます。
         </p>
         <div className={styles.appLinks}>
-          <FillButton href={EXTERNAL_LINKS.appStore} variant="white" size="sm" external>
+          <FillButton href={EXTERNAL_LINKS.appStore} variant="white" size="sm" external icon={<StoreIcon store="apple" />}>
             App Store
           </FillButton>
-          <FillButton href={EXTERNAL_LINKS.googlePlay} variant="white" size="sm" external>
+          <FillButton href={EXTERNAL_LINKS.googlePlay} variant="white" size="sm" external icon={<StoreIcon store="googlePlay" />}>
             Google Play
           </FillButton>
         </div>

@@ -1,4 +1,5 @@
 .map {
+  border-radius: var(--radius);
   position: relative;
   aspect-ratio: 4 / 3;
   border: 1px solid var(--border);
@@ -6,6 +7,7 @@
 }
 
 .frame {
+  border-radius: var(--radius);
   position: absolute;
   inset: 0;
   width: 100%;

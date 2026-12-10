@@ -1,3 +1,4 @@
+import type { CSSProperties } from "react";
 import styles from "./GuestProfile.module.css";
 
 const HIGHLIGHT = /(「[^」]+」|[0-9.]+億回(?:再生)?(?:超|を超える)?|1位)/;
@@ -18,14 +19,38 @@ const emphasize = (text: string) =>
     ),
   );
 
-export default function GuestProfile({ profile }: { profile: string }) {
+type Props = {
+  name: string;
+  role: string;
+  color: string;
+  profile: string;
+  photo: { src: string; alt: string };
+};
+
+export default function GuestProfile({
+  name,
+  role,
+  color,
+  profile,
+  photo,
+}: Props) {
   return (
-    <div className={styles.profile}>
-      <details className={styles.more}>
-        <summary>
-          <span className={styles.profileLabel}>PROFILE</span>
-          プロフィールを読む
-        </summary>
+    <article
+      className={styles.profile}
+      style={{ "--guest-color": color } as CSSProperties}
+      data-reveal=""
+    >
+      <div className={styles.photo}>
+        {photo.src && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img className={styles.photoImage} src={photo.src} alt={photo.alt} />
+        )}
+      </div>
+      <div className={styles.text}>
+        <header className={styles.head}>
+          <p className={styles.role}>{role}</p>
+          <h2 className={styles.name}>{name}</h2>
+        </header>
         <ol className={styles.timeline}>
           {profile
             .split("\n")
@@ -42,7 +67,7 @@ export default function GuestProfile({ profile }: { profile: string }) {
               );
             })}
         </ol>
-      </details>
-    </div>
+      </div>
+    </article>
   );
 }

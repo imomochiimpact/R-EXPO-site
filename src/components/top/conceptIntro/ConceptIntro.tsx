@@ -13,7 +13,7 @@ export default function ConceptIntro() {
         学校や年齢といった枠を越え、まだ見ぬ可能性を見つける場所へ。
       </p>
       <TransitionLink href="/about" origin="underline" className={styles.more}>
-        コンセプト・ご挨拶を読む →
+        コンセプト・ご挨拶を読む <span data-transition-origin="">→</span>
       </TransitionLink>
     </section>
   );

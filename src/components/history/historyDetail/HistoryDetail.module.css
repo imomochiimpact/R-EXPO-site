@@ -59,6 +59,7 @@
 }
 
 .photo {
+  border-radius: var(--radius);
   position: relative;
   display: grid;
   place-items: center;
@@ -124,6 +125,7 @@
 }
 
 .stats {
+  border-radius: var(--radius);
   display: grid;
   gap: 1px;
   margin: 0;

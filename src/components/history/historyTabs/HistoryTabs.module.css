@@ -8,6 +8,7 @@
 }
 
 .tab {
+  border-radius: var(--radius);
   display: inline-block;
   padding: 8px 16px;
   border: 1px solid var(--textSecondary);

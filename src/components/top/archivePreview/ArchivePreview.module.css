@@ -64,6 +64,7 @@
 }
 
 .photo {
+  border-radius: var(--radius);
   position: relative;
   flex: 0 0 auto;
   width: clamp(180px, 18vw, 232px);

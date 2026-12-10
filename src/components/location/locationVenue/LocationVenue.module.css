@@ -6,6 +6,7 @@
 }
 
 .photo {
+  border-radius: var(--radius);
   position: relative;
   display: grid;
   place-items: center;

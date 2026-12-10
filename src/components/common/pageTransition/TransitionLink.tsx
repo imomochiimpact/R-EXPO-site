@@ -25,8 +25,25 @@ const originRect = (el: HTMLElement, origin: Origin): DOMRect => {
     const w = parseFloat(getComputedStyle(el).borderLeftWidth) || 4;
     return new DOMRect(r.left, r.top, w, r.height);
   }
-  if (origin === "underline") return new DOMRect(r.left, r.bottom - 2, r.width, 2);
+  if (origin === "underline") {
+    const y = textUnderlineY(el);
+    return new DOMRect(r.left, y ?? r.bottom - 2, r.width, 2);
+  }
   return r;
+};
+
+// text-decoration の下線は要素の矩形の下端ではなく「ベースライン + text-underline-offset」に引かれる。
+// 高さ0のマーカーを末尾に置いてベースラインを測る
+const textUnderlineY = (el: HTMLElement): number | undefined => {
+  const style = getComputedStyle(el);
+  if (!style.textDecorationLine.includes("underline")) return undefined;
+  const marker = document.createElement("span");
+  marker.style.cssText = "display:inline-block;width:0;height:0;vertical-align:baseline";
+  el.append(marker);
+  const baseline = marker.getBoundingClientRect().bottom;
+  marker.remove();
+  // Chrome 実測：下線の上端はベースライン + offset より 0.5px 上
+  return baseline + (parseFloat(style.textUnderlineOffset) || 0) - 0.5;
 };
 
 // HeaderNav.module.css の .link の高さと同じ計算：ロゴ下端 + ロゴ高さ×0.12

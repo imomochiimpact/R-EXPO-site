@@ -6,6 +6,7 @@
 }
 
 .shadow {
+  border-radius: var(--radius);
   position: absolute;
   inset: 0;
   background-color: var(--primary);
@@ -13,6 +14,7 @@
 }
 
 .frame {
+  border-radius: var(--radius);
   position: relative;
   aspect-ratio: 1;
   border: 8px solid var(--white);

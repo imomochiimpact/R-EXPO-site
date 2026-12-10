@@ -63,6 +63,7 @@
 }
 
 .urlBox {
+  border-radius: var(--radius);
   display: flex;
   gap: 12px;
   align-items: center;
@@ -86,6 +87,7 @@
 }
 
 .sponsors {
+  border-radius: var(--radius);
   margin-top: 28px;
   padding: 20px;
   background-color: var(--surfaceVariant);

@@ -7,6 +7,7 @@ import styles from "./FillButton.module.css";
 type Props = {
   href: string;
   children: ReactNode;
+  icon?: ReactNode;
   variant?: "navy" | "white" | "solid" | "teal";
   size?: "md" | "sm";
   external?: boolean;
@@ -24,6 +25,7 @@ const setFill = (e: PointerEvent<HTMLElement>, r: string) => {
 export default function FillButton({
   href,
   children,
+  icon,
   variant = "navy",
   size = "md",
   external = false,
@@ -33,11 +35,13 @@ export default function FillButton({
   const arrow = external ? "↗" : "→";
   const content = (
     <>
+      {icon}
       <span className={styles.label}>{children}</span>
       <span className={styles.arrow} aria-hidden="true">
         {arrow}
       </span>
       <span className={styles.fill} aria-hidden="true">
+        {icon}
         <span className={styles.label}>{children}</span>
         <span className={styles.arrow}>{arrow}</span>
       </span>

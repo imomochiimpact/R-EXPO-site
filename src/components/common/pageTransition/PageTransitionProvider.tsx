@@ -82,6 +82,7 @@ export default function PageTransitionProvider({ children }: { children: ReactNo
     window.clearTimeout(fallback.current);
 
     await nextFrame(); // 新しいページの描画とスクロールリセットを待つ
+
     const target = document.querySelector<HTMLElement>("[data-transition-target]");
     document.documentElement.dataset.transition = "reveal";
     if (target) {

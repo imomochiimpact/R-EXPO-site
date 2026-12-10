@@ -90,6 +90,7 @@
 }
 
 .nameplate {
+  border-radius: var(--radius);
   width: max-content;
   padding: 16px 24px;
   background-color: var(--primary);
@@ -122,24 +123,45 @@
   font-weight: 500;
   line-height: 1.9;
   white-space: pre-line;
+  word-break: auto-phrase;
 }
 
-.inner .notice {
-  padding: 12px 16px;
-  border: 2px solid var(--primary);
-  background-color: var(--white);
-  font-size: var(--text-sm);
-  font-weight: 700;
-  line-height: 1.8;
+.profileLink,
+.noticeLink {
+  color: var(--primary);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
 }
 
 .noticeLink {
-  display: block;
-  width: fit-content;
-  margin-top: 8px;
-  color: var(--primary);
-  text-decoration: underline;
-  text-underline-offset: 4px;
+  white-space: nowrap;
+}
+
+.profileLink {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: var(--text-md);
+  font-weight: 500;
+  line-height: 1.9;
+}
+
+@media (hover: hover) {
+  .profileLink:hover,
+  .noticeLink:hover {
+    text-decoration-thickness: 2px;
+  }
+}
+
+.inner .notice {
+  border-radius: var(--radius);
+  padding: 12px 16px;
+  border: 1px solid var(--primary);
+  background-color: color-mix(in srgb, var(--guest-color) 12%, var(--white));
+  font-size: var(--text-sm);
+  font-weight: 700;
+  line-height: 1.8;
+  word-break: auto-phrase;
 }
 
 @media (max-width: 979px) {

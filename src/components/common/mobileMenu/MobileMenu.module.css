@@ -1,4 +1,5 @@
 .burger {
+  border-radius: var(--radius);
   position: relative;
   display: none;
   place-items: center;
@@ -62,6 +63,7 @@
 }
 
 .close {
+  border-radius: var(--radius);
   position: relative;
   width: 44px;
   height: 44px;
@@ -166,6 +168,7 @@
 }
 
 .external {
+  border-radius: var(--radius);
   display: inline-block;
   padding: 10px 16px;
   border: 1px solid var(--textSecondary);

@@ -36,6 +36,7 @@
 }
 
 .row {
+  border-radius: var(--radius);
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   scroll-margin-top: calc(var(--header-h) + 12px);
@@ -49,6 +50,7 @@
 .row[data-tone="purple"] { --accent: var(--accentPurple); }
 
 .figure {
+  border-radius: var(--radius);
   position: relative;
   min-height: 320px;
   margin: 0;

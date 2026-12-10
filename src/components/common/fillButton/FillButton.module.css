@@ -1,4 +1,5 @@
 .button {
+  border-radius: var(--radius);
   --r: 0px;
   --x: 50%;
   --y: 50%;

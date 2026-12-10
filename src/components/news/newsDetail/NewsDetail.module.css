@@ -5,6 +5,7 @@
 }
 
 .article {
+  border-radius: var(--radius);
   padding: clamp(24px, 3vw, 40px);
   border: 1px solid var(--border);
   background-color: var(--white);
@@ -109,6 +110,7 @@
 }
 
 .content img {
+  border-radius: var(--radius);
   display: block;
   max-width: 100%;
   height: auto;

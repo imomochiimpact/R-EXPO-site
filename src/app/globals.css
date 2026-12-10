@@ -33,6 +33,7 @@
   --header-logo: clamp(36px, 1.2vw + 32px, 48px);
   --header-pad: calc(var(--header-logo) * 0.4);
   --header-h: calc(var(--header-logo) + var(--header-pad) * 2);
+  --radius: 3px;
   --text-xs: 13px;
   --text-sm: 15px;
   --text-md: 17px;

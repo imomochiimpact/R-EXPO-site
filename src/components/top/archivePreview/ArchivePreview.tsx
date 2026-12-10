@@ -18,7 +18,7 @@ export default function ArchivePreview() {
             </h2>
           </div>
           <TransitionLink href="/history" origin="underline" className={styles.more}>
-            過去の開催を詳しく見る →
+            過去の開催を詳しく見る <span data-transition-origin="">→</span>
           </TransitionLink>
         </div>
       </div>
