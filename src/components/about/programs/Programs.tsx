@@ -20,9 +20,6 @@ export default function Programs() {
         <h2 id="programs-heading" className={styles.heading} data-reveal="">
           どんな企画が見られるの？
         </h2>
-        <p className={styles.hint} data-reveal="">
-          気になる言葉を押すと、ステージの紹介へ移動します
-        </p>
         <ul className={styles.list} data-reveal="">
           {GENRES.map((genre) => (
             <li

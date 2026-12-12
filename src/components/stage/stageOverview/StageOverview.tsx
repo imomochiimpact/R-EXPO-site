@@ -13,7 +13,7 @@ export default function StageOverview() {
       <div className={styles.inner}>
         <SectionTitle id="stage-heading" title="4つのステージ" tone="pink" />
         <p className={styles.lead}>
-          R-EXPO 2027は、4つのステージで構成されます。各企画の詳細は公式アプリでご覧いただけます。
+          R-EXPO 2027は、4つのカテゴリで構成されます。各企画の詳細は公式アプリでご覧いただけます。
         </p>
         <div className={styles.appLinks}>
           <FillButton href={EXTERNAL_LINKS.appStore} variant="white" size="sm" external icon={<StoreIcon store="apple" />}>
