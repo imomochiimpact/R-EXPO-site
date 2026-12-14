@@ -4,7 +4,7 @@ export const EVENT: EventInfo = {
   name: "R-EXPO 2027",
   catch: "まだ見ぬ個性を\n映し出せ",
   date: "2027.2.11",
-  admission: "入場には、事前の来場予約が必要です。",
+  admission: "入場は無料ですが、事前の来場予約が必要です。",
   venue: "札幌コンベンションセンター",
   venueUrl: "https://www.sora-scc.jp/",
   venueImage: {

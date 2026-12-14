@@ -3,7 +3,6 @@ import TransitionLink from "@/components/common/pageTransition/TransitionLink";
 import { SHOW_KEY_VISUAL } from "@/constants/keyVisual";
 import HeaderNav from "../headerNav/HeaderNav";
 import MobileMenu from "../mobileMenu/MobileMenu";
-import HeaderTicket from "./HeaderTicket";
 import styles from "./Header.module.css";
 
 export default function Header() {
@@ -21,7 +20,6 @@ export default function Header() {
         />
       </TransitionLink>
       <HeaderNav />
-      <HeaderTicket />
       <MobileMenu />
     </header>
   );

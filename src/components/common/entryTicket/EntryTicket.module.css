@@ -65,10 +65,17 @@
     translate 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
-.ticket:hover .stub,
 .ticket:focus-visible .stub {
   rotate: 9deg;
   translate: 3px 0;
+}
+
+/* タッチ端末ではタップ後に開いたままになるため、ホバーできる端末だけ */
+@media (hover: hover) {
+  .ticket:hover .stub {
+    rotate: 9deg;
+    translate: 3px 0;
+  }
 }
 
 .arrow,
@@ -103,10 +110,4 @@
   border-radius: var(--radius);
   outline: 2px solid var(--accentBlue);
   outline-offset: 8px;
-}
-
-@media (max-width: 979px) {
-  .ticket {
-    display: none;
-  }
 }

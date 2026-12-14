@@ -3,7 +3,6 @@ import ComingSoon from "@/components/common/comingSoon/ComingSoon";
 import PageHeader from "@/components/common/pageHeader/PageHeader";
 import SupportApply from "@/components/support/supportApply/SupportApply";
 import SupportLetter from "@/components/support/supportLetter/SupportLetter";
-import SupportNotice from "@/components/support/supportNotice/SupportNotice";
 import SupportTypes from "@/components/support/supportTypes/SupportTypes";
 import { PAGE_OPEN } from "@/constants/pages";
 
@@ -23,7 +22,6 @@ export default function Page() {
   return (
     <main>
       <PageHeader label="SUPPORT" title="寄付・協賛" tone="blue" />
-      <SupportNotice />
       <SupportLetter />
       <SupportTypes />
       <SupportApply />

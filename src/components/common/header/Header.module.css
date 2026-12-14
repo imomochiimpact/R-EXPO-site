@@ -41,9 +41,3 @@
   height: var(--header-logo);
   width: auto;
 }
-
-@media (max-width: 979px) {
-  .header {
-    gap: 12px;
-  }
-}
