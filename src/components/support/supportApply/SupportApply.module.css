@@ -25,7 +25,7 @@
 .num {
   color: var(--primary);
   font-family: var(--font-num);
-  font-size: 22px;
+  font-size: calc(22px * var(--heading-scale));
   font-weight: 700;
 }
 

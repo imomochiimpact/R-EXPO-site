@@ -43,3 +43,9 @@
 .footer[data-entry="true"] .inner {
   padding-bottom: 136px;
 }
+
+@media (max-width: 767px) {
+  .footer[data-entry="true"] .inner {
+    padding-bottom: 112px;
+  }
+}

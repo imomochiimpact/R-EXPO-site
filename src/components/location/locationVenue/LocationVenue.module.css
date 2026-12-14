@@ -36,7 +36,7 @@
 .name {
   margin: 8px 0 0;
   color: var(--primary);
-  font-size: clamp(24px, 3vw, 32px);
+  font-size: calc(clamp(24px, 3vw, 32px) * var(--heading-scale));
   font-weight: 700;
   line-height: 1.5;
 }
