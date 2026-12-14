@@ -3,6 +3,7 @@ import FillButton from "@/components/common/fillButton/FillButton";
 import SectionTitle from "@/components/common/sectionTitle/SectionTitle";
 import { EXTERNAL_LINKS } from "@/constants/links";
 import { SITE_URL } from "@/constants/site";
+import { INDIVIDUAL_SPONSORSHIP_OPEN } from "@/constants/support";
 import styles from "./SupportApply.module.css";
 
 export default function SupportApply() {
@@ -15,9 +16,16 @@ export default function SupportApply() {
             <span className={styles.num}>01</span>
             <div>
               <h3 className={styles.stepTitle}>個人向け協賛（保護者の方のみ）</h3>
-              <p className={styles.text}>ツムギノアンケートへの入力をお願いします。</p>
+              {INDIVIDUAL_SPONSORSHIP_OPEN ? (
+                <p className={styles.text}>ツムギノアンケートへの入力をお願いします。</p>
+              ) : (
+                <p className={styles.text}>
+                  <strong className={styles.closed}>上限に達したため、受付を終了しました。</strong>
+                  たくさんのお申し込みをいただき、ありがとうございました。すでにお申し込みいただいた方へのご案内は次のとおりです。
+                </p>
+              )}
               <ul className={styles.subList}>
-                <li>1月31日をもって申込を締め切らせていただきます。</li>
+                {INDIVIDUAL_SPONSORSHIP_OPEN && <li>1月31日をもって申込を締め切らせていただきます。</li>}
                 <li>2月初旬に式典観覧券を生徒にお渡しいたします。</li>
                 <li>2月25日に協賛額を学費口座から引き落とさせていただきます（領収証の発行はありません）。</li>
               </ul>

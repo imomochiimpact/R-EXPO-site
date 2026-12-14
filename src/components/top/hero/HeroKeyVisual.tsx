@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { SHOW_HERO_GUEST_BUTTON } from "@/constants/closingGuest";
 import { EVENT } from "@/constants/event";
+import { EXTERNAL_LINKS } from "@/constants/links";
 import FillButton from "@/components/common/fillButton/FillButton";
 import { weekdayOf } from "@/lib/weekday";
 import GuestButton from "./GuestButton";
@@ -50,11 +51,13 @@ export default function HeroKeyVisual() {
               <p className={styles.note}>{EVENT.admission}</p>
             </div>
           </div>
-          <div className={styles.infoButton}>
-            <FillButton href="/location" variant="white">
-              会場・アクセス
-            </FillButton>
-          </div>
+          {EXTERNAL_LINKS.entry && (
+            <div className={styles.infoButton}>
+              <FillButton href={EXTERNAL_LINKS.entry} variant="white" external>
+                来場予約はこちら
+              </FillButton>
+            </div>
+          )}
           {SHOW_HERO_GUEST_BUTTON && <GuestButton />}
         </div>
         <ScrollCue variant="pc" />

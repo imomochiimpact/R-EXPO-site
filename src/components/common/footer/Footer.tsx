@@ -5,7 +5,7 @@ import styles from "./Footer.module.css";
 
 export default function Footer() {
   return (
-    <footer className={styles.footer}>
+    <footer className={styles.footer} data-entry={Boolean(EXTERNAL_LINKS.entry)}>
       <div className={styles.inner}>
         <div>
           <Image

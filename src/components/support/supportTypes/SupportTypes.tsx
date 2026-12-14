@@ -1,4 +1,5 @@
 import SectionTitle from "@/components/common/sectionTitle/SectionTitle";
+import { INDIVIDUAL_SPONSORSHIP_OPEN } from "@/constants/support";
 import type { AccentTone } from "@/types/tone";
 import styles from "./SupportTypes.module.css";
 
@@ -6,6 +7,7 @@ type Plan = {
   price?: number;
   perUnit?: boolean;
   benefit: string;
+  closed?: boolean;
 };
 
 const TARGETS: { label: string; note?: string }[] = [
@@ -24,7 +26,12 @@ const TYPES: { name: string; tone: AccentTone; plans: Plan[] }[] = [
     tone: "pink",
     plans: [
       { price: 5000, perUnit: true, benefit: "公式パンフレットへの広告掲載が可能" },
-      { price: 3000, perUnit: true, benefit: "式典の観覧、各企画の優先観覧が可能" },
+      {
+        price: 3000,
+        perUnit: true,
+        benefit: "式典の観覧、各企画の優先観覧が可能",
+        closed: !INDIVIDUAL_SPONSORSHIP_OPEN,
+      },
     ],
   },
   {
@@ -61,8 +68,10 @@ export default function SupportTypes() {
                   <td
                     key={plan.benefit}
                     className={styles.cell}
+                    data-closed={plan.closed}
                     colSpan={type.plans.length === 1 ? TARGETS.length : 1}
                   >
+                    {plan.closed && <p className={styles.closed}>受付終了</p>}
                     {plan.price && (
                       <p className={styles.price}>
                         {plan.perUnit && <span className={styles.unitBefore}>一口</span>}
@@ -71,6 +80,9 @@ export default function SupportTypes() {
                       </p>
                     )}
                     <p className={styles.benefit}>{plan.benefit}</p>
+                    {plan.closed && (
+                      <p className={styles.closedNote}>上限に達したため、受付を終了しました。</p>
+                    )}
                   </td>
                 ))}
               </tr>

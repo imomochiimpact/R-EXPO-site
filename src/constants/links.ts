@@ -4,5 +4,5 @@ export const EXTERNAL_LINKS = {
   supportForm: "https://docs.google.com/forms/d/e/1FAIpQLSeaYy6y4t-TtOFWo4AyTO4LGi21X6npDTZbdaBB7myPwOePug/viewform",
   appStore: "https://apps.apple.com/jp/app/r-events/id6773613459",
   googlePlay: "https://play.google.com/store/apps/details?id=com.rsai.app",
-  entry: "", // 参加方法の遷移先
+  entry: "https://program-service.ritsumei.ac.jp/public/seminar/view/42736", // 来場予約ページ
 } as const;

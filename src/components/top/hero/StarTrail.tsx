@@ -1,11 +1,8 @@
-"use client";
-
-import { useEffect, useRef } from "react";
 import styles from "./KvImages.module.css";
 
 const CX = 2011.5;
 const CY = 1704.5;
-const PERIOD_MS = 200000;
+const R = 3770;
 
 const CIRCLES: { cx: number; cy: number; r: number }[] = [
   { cx: 2011.5, cy: 1704.5, r: 6 },
@@ -46,42 +43,18 @@ const PATHS: string[] = [
 ];
 
 export default function StarTrail() {
-  const groupRef = useRef<SVGGElement>(null);
-
-  useEffect(() => {
-    const group = groupRef.current;
-    if (!group) return;
-    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    if (motion.matches) return;
-
-    const root = document.documentElement;
-    let frame = 0;
-    const tick = (now: number) => {
-      if (root.dataset.heroVisible !== "false") {
-        const angle = -((now % PERIOD_MS) / PERIOD_MS) * 360;
-        group.setAttribute("transform", `rotate(${angle} ${CX} ${CY})`);
-      }
-      frame = requestAnimationFrame(tick);
-    };
-    frame = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(frame);
-  }, []);
-
   return (
     <div className={styles.starFade}>
-      <svg
-        className={styles.starTrail}
-        viewBox="0 0 2400 3395"
-        preserveAspectRatio="none"
-        overflow="visible"
-        aria-hidden="true"
-      >
-        <g
-          ref={groupRef}
+      <div className={styles.starBox}>
+        <svg
+          className={styles.starTrail}
+          viewBox={`${CX - R} ${CY - R} ${R * 2} ${R * 2}`}
+          preserveAspectRatio="none"
           fill="none"
           stroke="#FFFFFF"
           strokeWidth={1.1}
           strokeLinecap="round"
+          aria-hidden="true"
         >
           {CIRCLES.map((c) => (
             <circle
@@ -95,8 +68,8 @@ export default function StarTrail() {
           {PATHS.map((d) => (
             <path key={d} d={d} vectorEffect="non-scaling-stroke" />
           ))}
-        </g>
-      </svg>
+        </svg>
+      </div>
     </div>
   );
 }

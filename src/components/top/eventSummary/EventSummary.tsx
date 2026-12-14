@@ -1,6 +1,7 @@
 import FillButton from "@/components/common/fillButton/FillButton";
 import { EVENT } from "@/constants/event";
 import { SHOW_KEY_VISUAL } from "@/constants/keyVisual";
+import { EXTERNAL_LINKS } from "@/constants/links";
 import { weekdayOf } from "@/lib/weekday";
 import styles from "./EventSummary.module.css";
 
@@ -25,9 +26,13 @@ export default function EventSummary() {
           <p className={styles.venue}>{EVENT.venue}</p>
           <p className={styles.note}>{EVENT.admission}</p>
         </div>
-        <div data-reveal="">
-          <FillButton href="/location">会場・アクセス</FillButton>
-        </div>
+        {EXTERNAL_LINKS.entry && (
+          <div data-reveal="">
+            <FillButton href={EXTERNAL_LINKS.entry} variant="navy" external>
+              来場予約はこちら
+            </FillButton>
+          </div>
+        )}
       </div>
     </section>
   );

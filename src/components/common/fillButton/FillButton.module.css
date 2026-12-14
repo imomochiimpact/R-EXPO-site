@@ -67,6 +67,7 @@
   display: flex;
   gap: 14px;
   align-items: center;
+  justify-content: inherit;
   padding: inherit;
   background-color: var(--fill-bg);
   color: var(--fill-fg);

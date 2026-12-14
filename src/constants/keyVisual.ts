@@ -1,4 +1,4 @@
-export const SHOW_KEY_VISUAL: boolean = false;
+export const SHOW_KEY_VISUAL: boolean = true;
 
 export const KV_BASE = "https://img.r-expo.site/2027/brand/kv/";
 

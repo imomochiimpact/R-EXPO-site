@@ -1,0 +1,76 @@
+.ticket {
+  display: none;
+}
+
+@media (max-width: 979px) {
+  .ticket {
+    position: relative;
+    display: grid;
+    flex-shrink: 0;
+    grid-template-columns: 88px 30px;
+    place-items: center;
+    width: 118px;
+    height: 36px;
+    margin-left: auto;
+    color: var(--primary);
+    text-decoration: none;
+    transition:
+      opacity 0.4s var(--ease-out),
+      visibility 0.4s var(--ease-out);
+  }
+
+  :global(html[data-hero-visible="true"]) .ticket,
+  :global(html:not([data-hero-visible]):has([data-hero-observer])) .ticket {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+/* ロゴ・メニューと並べると収まらない幅。予約へはメニュー内のボタンから行ける */
+@media (max-width: 355px) {
+  .ticket {
+    display: none;
+  }
+}
+
+.shape {
+  position: absolute;
+  inset: 0;
+  width: 118px;
+  height: 36px;
+}
+
+.paper {
+  fill: var(--white);
+}
+
+.perforation {
+  fill: none;
+  stroke: var(--primary);
+  stroke-width: 1.5;
+  stroke-dasharray: 3 3;
+}
+
+.label,
+.arrow {
+  position: relative;
+  line-height: 1;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.arrow {
+  font-family: var(--font-num);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.ticket:focus-visible {
+  border-radius: var(--radius);
+  outline: 2px solid var(--accentBlue);
+  outline-offset: 3px;
+}

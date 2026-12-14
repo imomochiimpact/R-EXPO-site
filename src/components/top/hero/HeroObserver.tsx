@@ -25,5 +25,5 @@ export default function HeroObserver() {
     };
   }, []);
 
-  return <span ref={ref} className={styles.observer} aria-hidden="true" />;
+  return <span ref={ref} className={styles.observer} data-hero-observer="" aria-hidden="true" />;
 }

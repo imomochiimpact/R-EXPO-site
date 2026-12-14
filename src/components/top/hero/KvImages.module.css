@@ -12,8 +12,7 @@
   animation-delay: calc(var(--enter, 0s) * 0.5);
 }
 
-.layer img,
-.starTrail {
+.layer img {
   display: block;
   width: 100%;
   height: 100%;
@@ -29,12 +28,29 @@
   mask-image: linear-gradient(to right, transparent 0%, #000 42.857%);
 }
 
-.layer .starTrail {
+.starBox {
   position: absolute;
   top: 0;
   right: 0;
   width: 57.143%;
   height: 100%;
+}
+
+/* 回転の中心がSVGの中央に来る大きさ。描き直さずGPUで回すため、SVG全体をtransformで回す */
+.starTrail {
+  position: absolute;
+  top: -60.84%;
+  left: -73.271%;
+  display: block;
+  width: 314.167%;
+  height: 222.091%;
+  will-change: transform;
+  animation: starSpin 200s linear infinite;
+}
+
+:global(html[data-hero-visible="false"]) .starTrail,
+:global(html[data-hero-visible="false"]) .blink {
+  animation-play-state: paused;
 }
 
 .still {
@@ -56,6 +72,12 @@
 .decor {
   position: absolute;
   height: auto;
+}
+
+@keyframes starSpin {
+  to {
+    transform: rotate(-360deg);
+  }
 }
 
 @keyframes kvIn {

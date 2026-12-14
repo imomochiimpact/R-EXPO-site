@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter, Oswald, Zen_Kaku_Gothic_New } from "next/font/google";
 import Header from "@/components/common/header/Header";
 import Footer from "@/components/common/footer/Footer";
+import EntryTicket from "@/components/common/entryTicket/EntryTicket";
 import DragGuard from "@/components/common/dragGuard/DragGuard";
 import { SITE_DESCRIPTION, SITE_URL } from "@/constants/site";
 import "./globals.css";
@@ -78,6 +79,7 @@ export default function RootLayout({
           <Header />
           {children}
           <Footer />
+          <EntryTicket />
           <DragGuard />
         </PageTransitionProvider>
       </body>

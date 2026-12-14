@@ -1,0 +1,112 @@
+.ticket {
+  position: fixed;
+  right: clamp(16px, 3vw, 32px);
+  bottom: clamp(16px, 3vw, 32px);
+  z-index: 40;
+  width: 260px;
+  height: 76px;
+  color: var(--primary);
+  text-decoration: none;
+  transition:
+    opacity 0.4s var(--ease-out),
+    translate 0.4s var(--ease-out),
+    visibility 0.4s var(--ease-out);
+}
+
+/* 2つ目は、HeroObserver が属性を付けるまでの間に一瞬見えるのを防ぐ */
+:global(html[data-hero-visible="true"]) .ticket,
+:global(html:not([data-hero-visible]):has([data-hero-observer])) .ticket {
+  opacity: 0;
+  translate: 0 16px;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.shape {
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  width: 269px;
+  height: 85px;
+  overflow: visible;
+  /* 当たり判定は動かない .ticket の箱だけにする（半券が動いてもホバーが外れない） */
+  pointer-events: none;
+}
+
+.shadow {
+  fill: var(--navy50);
+}
+
+.navy {
+  fill: var(--primary);
+}
+
+.white {
+  fill: var(--white);
+}
+
+.line {
+  fill: none;
+  stroke: var(--primary);
+  stroke-width: 2;
+}
+
+.perforation {
+  fill: none;
+  stroke: var(--white);
+  stroke-width: 2;
+  stroke-dasharray: 4 4;
+}
+
+.stub {
+  transform-origin: 188px 76px;
+  transition:
+    rotate 0.45s cubic-bezier(0.34, 1.56, 0.64, 1),
+    translate 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.ticket:hover .stub,
+.ticket:focus-visible .stub {
+  rotate: 9deg;
+  translate: 3px 0;
+}
+
+.arrow,
+.entry {
+  fill: var(--white);
+  font-family: var(--font-num);
+  font-weight: 500;
+  text-anchor: middle;
+}
+
+.arrow {
+  font-size: 22px;
+}
+
+.entry {
+  font-size: 11px;
+  letter-spacing: 0.18em;
+}
+
+.label {
+  position: absolute;
+  inset: 0 auto 0 0;
+  display: grid;
+  place-items: center;
+  width: 188px;
+  font-size: 18px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.ticket:focus-visible {
+  border-radius: var(--radius);
+  outline: 2px solid var(--accentBlue);
+  outline-offset: 8px;
+}
+
+@media (max-width: 979px) {
+  .ticket {
+    display: none;
+  }
+}

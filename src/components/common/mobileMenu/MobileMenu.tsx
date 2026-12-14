@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import FillButton from "@/components/common/fillButton/FillButton";
 import TransitionLink from "@/components/common/pageTransition/TransitionLink";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
@@ -117,18 +118,25 @@ export default function MobileMenu() {
             </ul>
           </nav>
 
-          <ul className={styles.externals}>
-            <li>
-              <a href={EXTERNAL_LINKS.school} target="_blank" rel="noopener noreferrer" className={styles.external}>
-                学校公式サイト
-              </a>
-            </li>
-            <li>
-              <a href={EXTERNAL_LINKS.instagram} target="_blank" rel="noopener noreferrer" className={styles.external}>
-                Instagram
-              </a>
-            </li>
-          </ul>
+          <div className={styles.bottom}>
+            {EXTERNAL_LINKS.entry && (
+              <FillButton href={EXTERNAL_LINKS.entry} variant="white" external className={styles.entry}>
+                来場予約はこちら
+              </FillButton>
+            )}
+            <ul className={styles.externals}>
+              <li>
+                <a href={EXTERNAL_LINKS.school} target="_blank" rel="noopener noreferrer" className={styles.external}>
+                  学校公式サイト
+                </a>
+              </li>
+              <li>
+                <a href={EXTERNAL_LINKS.instagram} target="_blank" rel="noopener noreferrer" className={styles.external}>
+                  Instagram
+                </a>
+              </li>
+            </ul>
+          </div>
         </div>
       )}
     </>

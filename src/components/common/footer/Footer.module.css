@@ -38,3 +38,10 @@
   font-size: var(--text-xs);
   line-height: 1.8;
 }
+
+/* 右下に固定の EntryTicket がクレジットに重ならないための余白 */
+@media (min-width: 980px) {
+  .footer[data-entry="true"] .inner {
+    padding-bottom: 136px;
+  }
+}

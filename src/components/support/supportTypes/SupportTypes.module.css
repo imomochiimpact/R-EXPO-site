@@ -126,3 +126,35 @@
   line-height: 1.7;
   text-wrap: balance;
 }
+
+.cell .closed {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 6px 16px;
+  border-radius: var(--radius);
+  background-color: var(--accentPink);
+  color: var(--primary);
+  font-size: var(--text-lg);
+  font-weight: 700;
+}
+
+.table .cell[data-closed="true"] {
+  background-color: color-mix(in srgb, var(--accentPinkSoft) 45%, var(--white));
+}
+
+.cell[data-closed="true"] .price {
+  color: var(--textSub);
+}
+
+.cell[data-closed="true"] .benefit {
+  color: var(--textSub);
+}
+
+.cell .closedNote {
+  margin-top: 8px;
+  color: var(--primary);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  line-height: 1.7;
+  text-wrap: balance;
+}

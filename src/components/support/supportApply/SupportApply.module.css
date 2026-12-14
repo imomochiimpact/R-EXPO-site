@@ -42,6 +42,17 @@
   line-height: 1.9;
 }
 
+.closed {
+  display: block;
+  margin: 4px 0 10px;
+  padding: 10px 14px;
+  border: 2px solid var(--accentPink);
+  border-radius: var(--radius);
+  background-color: color-mix(in srgb, var(--accentPinkSoft) 45%, var(--white));
+  color: var(--primary);
+  font-weight: 700;
+}
+
 .subList {
   margin: 8px 0 0;
   padding-left: 1.2em;
