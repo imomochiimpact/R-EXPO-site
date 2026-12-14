@@ -13,7 +13,6 @@
     visibility 0.4s var(--ease-out);
 }
 
-/* 2つ目は、HeroObserver が属性を付けるまでの間に一瞬見えるのを防ぐ */
 :global(html[data-hero-visible="true"]) .ticket,
 :global(html:not([data-hero-visible]):has([data-hero-observer])) .ticket {
   opacity: 0;
@@ -22,7 +21,6 @@
   pointer-events: none;
 }
 
-/* 隠れるときは速く、出るときは .ticket の 0.4s でゆっくり */
 :global(html[data-scrolling]) .ticket:not(:focus-visible) {
   opacity: 0;
   visibility: hidden;
@@ -130,5 +128,15 @@
   .entry {
     font-size: 13px;
     letter-spacing: 0.1em;
+  }
+}
+
+/* スクロールが止まったあと、ゆっくりフェードインさせる（隠れるときは html[data-scrolling] 側の 0.2s） */
+@media (max-width: 979px) {
+  .ticket {
+    transition:
+      opacity 3s ease-in-out,
+      translate 0.4s var(--ease-out),
+      visibility 1s;
   }
 }
