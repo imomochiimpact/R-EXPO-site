@@ -1,8 +1,13 @@
+"use client";
+
+import { useEffect, useRef } from "react";
 import styles from "./KvImages.module.css";
 
 const CX = 2011.5;
 const CY = 1704.5;
 const R = 3770;
+const LINE_WIDTH = 1.1;
+const MAX_PIXELS = 3072;
 
 const CIRCLES: { cx: number; cy: number; r: number }[] = [
   { cx: 2011.5, cy: 1704.5, r: 6 },
@@ -42,33 +47,46 @@ const PATHS: string[] = [
   "M2011.5 -2055.5A3760 3760 0 1 1 131.5 -1551.8",
 ];
 
+const draw = (canvas: HTMLCanvasElement) => {
+  const size = canvas.clientWidth;
+  const ctx = canvas.getContext("2d");
+  if (!size || !ctx) return;
+
+  const pixels = Math.min(Math.round(size * Math.min(window.devicePixelRatio, 2)), MAX_PIXELS);
+  if (canvas.width === pixels) return;
+  canvas.width = pixels;
+  canvas.height = pixels;
+
+  const scale = pixels / (R * 2);
+  ctx.scale(scale, scale);
+  ctx.translate(R - CX, R - CY);
+  ctx.strokeStyle = "#FFFFFF";
+  ctx.lineWidth = (LINE_WIDTH * R * 2) / size;
+  ctx.lineCap = "round";
+  CIRCLES.forEach((c) => {
+    ctx.beginPath();
+    ctx.arc(c.cx, c.cy, c.r, 0, Math.PI * 2);
+    ctx.stroke();
+  });
+  PATHS.forEach((d) => ctx.stroke(new Path2D(d)));
+};
+
+// SVG のまま回すと Firefox 系では毎フレーム描き直しになるため、canvas に一度だけ描いて CSS で回す
 export default function StarTrail() {
+  const ref = useRef<HTMLCanvasElement>(null);
+
+  useEffect(() => {
+    const canvas = ref.current;
+    if (!canvas) return;
+    const observer = new ResizeObserver(() => draw(canvas));
+    observer.observe(canvas);
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <div className={styles.starFade}>
       <div className={styles.starBox}>
-        <svg
-          className={styles.starTrail}
-          viewBox={`${CX - R} ${CY - R} ${R * 2} ${R * 2}`}
-          preserveAspectRatio="none"
-          fill="none"
-          stroke="#FFFFFF"
-          strokeWidth={1.1}
-          strokeLinecap="round"
-          aria-hidden="true"
-        >
-          {CIRCLES.map((c) => (
-            <circle
-              key={c.r}
-              cx={c.cx}
-              cy={c.cy}
-              r={c.r}
-              vectorEffect="non-scaling-stroke"
-            />
-          ))}
-          {PATHS.map((d) => (
-            <path key={d} d={d} vectorEffect="non-scaling-stroke" />
-          ))}
-        </svg>
+        <canvas ref={ref} className={styles.starTrail} aria-hidden="true" />
       </div>
     </div>
   );

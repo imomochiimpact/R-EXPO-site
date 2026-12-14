@@ -22,6 +22,14 @@
   pointer-events: none;
 }
 
+/* 隠れるときは速く、出るときは .ticket の 0.4s でゆっくり */
+:global(html[data-scrolling]) .ticket:not(:focus-visible) {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition-duration: 0.2s;
+}
+
 .shape {
   position: absolute;
   top: -2px;

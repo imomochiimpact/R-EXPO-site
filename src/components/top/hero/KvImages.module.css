@@ -24,8 +24,15 @@
   right: 0;
   bottom: 0;
   width: 175%;
-  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 42.857%);
-  mask-image: linear-gradient(to right, transparent 0%, #000 42.857%);
+  overflow: hidden;
+}
+
+/* mask は毎フレームの合成が重いため、背景と同じ色を上に重ねて左側をぼかす */
+.starFade::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, #00022e 0%, rgba(0, 2, 46, 0) 42.857%);
+  content: "";
 }
 
 .starBox {
@@ -36,7 +43,7 @@
   height: 100%;
 }
 
-/* 回転の中心がSVGの中央に来る大きさ。描き直さずGPUで回すため、SVG全体をtransformで回す */
+/* 回転の中心がcanvasの中央に来る大きさ。描き直さずGPUで回すため、canvas全体をtransformで回す */
 .starTrail {
   position: absolute;
   top: -60.84%;
