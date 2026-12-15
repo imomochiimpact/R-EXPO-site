@@ -27,7 +27,6 @@ export default function SupportApply() {
               <ul className={styles.subList}>
                 {INDIVIDUAL_SPONSORSHIP_OPEN && <li>1月31日をもって申込を締め切らせていただきます。</li>}
                 <li>2月初旬に式典観覧券を生徒にお渡しいたします。</li>
-                <li>2月25日に協賛額を学費口座から引き落とさせていただきます（領収証の発行はありません）。</li>
               </ul>
             </div>
           </li>
