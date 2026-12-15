@@ -27,10 +27,35 @@
   font-size: var(--text-xs);
 }
 
+.links {
+  container-type: inline-size;
+}
+
 .buttons {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-auto-columns: 1fr;
+  grid-auto-flow: column;
   gap: 10px;
+  width: fit-content;
+}
+
+.buttons > a {
+  justify-content: center;
+}
+
+/* 2つ並べると枠からはみ出す幅では縦に積む */
+@container (max-width: 343px) {
+  .buttons {
+    grid-auto-flow: row;
+  }
+}
+
+@media (max-width: 767px) {
+  @container (min-width: 312px) {
+    .buttons {
+      grid-auto-flow: column;
+    }
+  }
 }
 
 .credit {

@@ -34,13 +34,15 @@ export default function AppPromo() {
               <li key={feature}>{feature}</li>
             ))}
           </ul>
-          <div className={styles.buttons}>
-            <FillButton href={EXTERNAL_LINKS.appStore} variant="solid" external icon={<StoreIcon store="apple" />}>
-              App Store
-            </FillButton>
-            <FillButton href={EXTERNAL_LINKS.googlePlay} variant="solid" external icon={<StoreIcon store="googlePlay" />}>
-              Google Play
-            </FillButton>
+          <div className={styles.stores}>
+            <div className={styles.buttons}>
+              <FillButton href={EXTERNAL_LINKS.appStore} variant="solid" external icon={<StoreIcon store="apple" />}>
+                App Store
+              </FillButton>
+              <FillButton href={EXTERNAL_LINKS.googlePlay} variant="solid" external icon={<StoreIcon store="googlePlay" />}>
+                Google Play
+              </FillButton>
+            </div>
           </div>
         </div>
         <ul className={styles.shots} data-reveal="">

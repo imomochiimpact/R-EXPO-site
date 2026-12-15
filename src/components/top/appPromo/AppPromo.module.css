@@ -43,11 +43,36 @@
   line-height: 2;
 }
 
-.buttons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
+.stores {
+  container-type: inline-size;
   margin-top: 24px;
+}
+
+.buttons {
+  display: grid;
+  grid-auto-columns: 1fr;
+  grid-auto-flow: column;
+  gap: 12px;
+  width: fit-content;
+}
+
+.buttons > a {
+  justify-content: center;
+}
+
+/* 2つ並べると枠からはみ出す幅では縦に積む */
+@container (max-width: 457px) {
+  .buttons {
+    grid-auto-flow: row;
+  }
+}
+
+@media (max-width: 767px) {
+  @container (min-width: 426px) {
+    .buttons {
+      grid-auto-flow: column;
+    }
+  }
 }
 
 .shots {
