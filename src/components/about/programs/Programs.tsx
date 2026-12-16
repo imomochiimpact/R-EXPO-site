@@ -41,7 +41,7 @@ export default function Programs() {
           ))}
         </ul>
         <p className={styles.more} lang="en" data-reveal="">
-          and more…
+          and more…!
         </p>
         <p className={styles.closing} data-reveal="">
           いろんな「好き」が集まる
