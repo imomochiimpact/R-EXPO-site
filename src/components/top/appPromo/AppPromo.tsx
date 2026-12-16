@@ -1,4 +1,5 @@
 import Image from "next/image";
+import LoaderImage from "@/components/common/loaderImage/LoaderImage";
 import FillButton from "@/components/common/fillButton/FillButton";
 import StoreIcon from "@/components/common/storeIcon/StoreIcon";
 import SectionTitle from "@/components/common/sectionTitle/SectionTitle";
@@ -47,8 +48,16 @@ export default function AppPromo() {
         </div>
         <ul className={styles.shots} data-reveal="">
           {SHOTS.map((shot) => (
-            <li key={shot.src}>
-              <Image src={shot.src} alt={shot.alt} width={600} height={1300} unoptimized className={styles.shot} />
+            <li key={shot.src} className={styles.shotFrame}>
+              <LoaderImage
+                src={shot.src}
+                alt={shot.alt}
+                fill
+                sizes="(max-width: 979px) 30vw, 200px"
+                unoptimized
+                loading="eager"
+                className={styles.shot}
+              />
             </li>
           ))}
         </ul>

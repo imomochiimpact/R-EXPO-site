@@ -84,11 +84,15 @@
   list-style: none;
 }
 
-.shot {
-  display: block;
-  width: 100%;
-  height: auto;
+.shotFrame {
+  position: relative;
+  aspect-ratio: 600 / 1300;
+  overflow: hidden;
   border-radius: var(--radius);
+}
+
+.shot {
+  object-fit: cover;
 }
 
 @media (max-width: 979px) {
