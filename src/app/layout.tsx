@@ -4,7 +4,7 @@ import Header from "@/components/common/header/Header";
 import Footer from "@/components/common/footer/Footer";
 import EntryTicket from "@/components/common/entryTicket/EntryTicket";
 import DragGuard from "@/components/common/dragGuard/DragGuard";
-import { SITE_DESCRIPTION, SITE_URL } from "@/constants/site";
+import { OGP_IMAGE, SITE_DESCRIPTION, SITE_URL } from "@/constants/site";
 import "./globals.css";
 import Loeder from "@/components/common/loader/Loader";
 import LoadedCheckScript from "@/components/common/loader/LoadedCheckScript";
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     siteName: "R-EXPO 2027",
     description: SITE_DESCRIPTION,
     images: [{
-      url: "https://img.r-expo.site/2027/brand/ogp.png",
+      url: OGP_IMAGE,
       width: 1200,
       height: 630,
       alt: "R-EXPO 2027",
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: "https://img.r-expo.site/2027/brand/ogp.png",
+    images: OGP_IMAGE,
   },
 };
 
