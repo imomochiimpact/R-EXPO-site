@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 
-const IDLE_MS = 800;
+const IDLE_MS = 400;
 
 // スマホ・タブレットだけ、スクロール中と止まってから IDLE_MS の間 html[data-scrolling] を付ける
 export default function ScrollIdle() {

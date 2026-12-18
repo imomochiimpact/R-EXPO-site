@@ -11,7 +11,7 @@ export default function StageOverview() {
   return (
     <section className={styles.section} aria-labelledby="stage-heading">
       <div className={styles.inner}>
-        <SectionTitle id="stage-heading" title="4つのステージ" tone="pink" />
+        <SectionTitle id="stage-heading" title="4つのカテゴリ" tone="pink" />
         <p className={styles.lead}>
           R-EXPO 2027は、4つのカテゴリで構成されます。各企画の詳細は公式アプリでご覧いただけます。
         </p>
